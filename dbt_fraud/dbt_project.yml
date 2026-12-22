@@ -1,0 +1,11 @@
+name: 'banking_fraud_dbt'
+version: '1.0.0'
+profile: 'fraud_dw'
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+models:
+  banking_fraud_dbt:
+    +database: FRAUD_DW
+    +schema: ANALYTICS
+    +materialized: table

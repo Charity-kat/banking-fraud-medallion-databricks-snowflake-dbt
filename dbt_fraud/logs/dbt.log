@@ -1,0 +1,1868 @@
+[0m20:38:01.206903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F53E032270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F53AF456D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F540727C50>]}
+
+
+============================== 20:38:01.212632 | aa235f10-f82c-401f-be73-dea743517d5a ==============================
+[0m20:38:01.212632 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:38:01.213493 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m20:38:01.214014 [debug] [MainThread]: Tracking: tracking
+[0m20:38:01.217316 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  Could not find profile named 'fraud_dw'
+[0m20:38:01.218461 [debug] [MainThread]: Command `dbt run` failed at 20:38:01.218259 after 0.37 seconds
+[0m20:38:01.219024 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5406FFE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F540769A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F5407529C0>]}
+[0m20:38:01.219508 [debug] [MainThread]: Flushing usage events
+[0m20:38:02.739962 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:38:05.189986 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A5AF42270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A57E356D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A5D637C50>]}
+
+
+============================== 20:38:05.195586 | fc8f8218-213b-4e68-b385-760dfa846456 ==============================
+[0m20:38:05.195586 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:38:05.196714 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'invocation_command': 'dbt test', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m20:38:05.197143 [debug] [MainThread]: Tracking: tracking
+[0m20:38:05.200949 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  Could not find profile named 'fraud_dw'
+[0m20:38:05.202733 [debug] [MainThread]: Command `dbt test` failed at 20:38:05.202460 after 0.20 seconds
+[0m20:38:05.203463 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A5D60FE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A5D679A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024A5D65E9C0>]}
+[0m20:38:05.204050 [debug] [MainThread]: Flushing usage events
+[0m20:38:06.627909 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:53:07.156771 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002326173A270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002325E5E56D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023263DDFC50>]}
+
+
+============================== 20:53:07.161932 | b2b9629d-72d3-46ba-b35a-ad3a3308eeaf ==============================
+[0m20:53:07.161932 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:53:07.163163 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m20:53:07.163638 [debug] [MainThread]: Tracking: tracking
+[0m20:53:07.183150 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m20:53:07.185558 [info ] [MainThread]: python version: 3.13.15
+[0m20:53:07.188506 [info ] [MainThread]: python path: C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\.venv\Scripts\python.exe
+[0m20:53:07.189154 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m20:53:10.544769 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:53:10.545292 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:53:10.545607 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:53:10.670618 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m20:53:10.671384 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m20:53:10.671933 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\dbt_project.yml
+[0m20:53:10.672845 [info ] [MainThread]: adapter type: snowflake
+[0m20:53:10.673910 [info ] [MainThread]: adapter version: 1.12.6
+[0m20:53:10.791107 [info ] [MainThread]: Configuration:
+[0m20:53:10.792311 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:53:10.793801 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:53:10.794774 [info ] [MainThread]: Required dependencies:
+[0m20:53:10.795733 [debug] [MainThread]: Executing "git --help"
+[0m20:53:10.878493 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:53:10.879434 [debug] [MainThread]: STDERR: "b''"
+[0m20:53:10.879968 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:53:10.880802 [info ] [MainThread]: Connection:
+[0m20:53:10.881349 [info ] [MainThread]:   account: ao15548.af-south-1.aws
+[0m20:53:10.881927 [info ] [MainThread]:   user: katlegocharity7
+[0m20:53:10.882510 [info ] [MainThread]:   database: FRAUD_DW
+[0m20:53:10.882997 [info ] [MainThread]:   warehouse: ELT_WH
+[0m20:53:10.883743 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m20:53:10.884427 [info ] [MainThread]:   schema: ANALYTICS
+[0m20:53:10.884913 [info ] [MainThread]:   authenticator: None
+[0m20:53:10.885588 [info ] [MainThread]:   oauth_client_id: None
+[0m20:53:10.886193 [info ] [MainThread]:   query_tag: None
+[0m20:53:10.886810 [info ] [MainThread]:   client_session_keep_alive: False
+[0m20:53:10.887231 [info ] [MainThread]:   host: None
+[0m20:53:10.887765 [info ] [MainThread]:   port: None
+[0m20:53:10.888157 [info ] [MainThread]:   proxy_host: None
+[0m20:53:10.888515 [info ] [MainThread]:   proxy_port: None
+[0m20:53:10.888855 [info ] [MainThread]:   protocol: None
+[0m20:53:10.889155 [info ] [MainThread]:   connect_retries: 1
+[0m20:53:10.889550 [info ] [MainThread]:   connect_timeout: None
+[0m20:53:10.890059 [info ] [MainThread]:   retry_on_database_errors: False
+[0m20:53:10.890613 [info ] [MainThread]:   retry_all: False
+[0m20:53:10.891395 [info ] [MainThread]:   insecure_mode: False
+[0m20:53:10.892213 [info ] [MainThread]:   revocation_check_mode: None
+[0m20:53:10.893386 [info ] [MainThread]:   reuse_connections: True
+[0m20:53:10.894779 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m20:53:10.896426 [info ] [MainThread]:   workload_identity_provider: None
+[0m20:53:10.897270 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m20:53:10.897974 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m20:53:10.899169 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m20:53:11.267448 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m20:53:11.269659 [debug] [MainThread]: Using snowflake connection "debug"
+[0m20:53:11.269992 [debug] [MainThread]: On debug: select 1 as id
+[0m20:53:11.270236 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:53:11.638213 [error] [Dummy-3   ]: Snowflake login failed message=Incorrect username or password was specified. [166f5841-5e44-4196-9179-e5088c3eee05]
+[0m20:53:11.640502 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m20:53:11.641140 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m20:53:11.652388 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m20:53:11.653207 [info ] [MainThread]: [31m1 check failed:[0m
+[0m20:53:11.653938 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to login: Login error: Incorrect username or password was specified. [166f5841-5e44-4196-9179-e5088c3eee05], code: 390100
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m20:53:11.655418 [debug] [MainThread]: Command `dbt debug` failed at 20:53:11.655287 after 4.91 seconds
+[0m20:53:11.655730 [debug] [MainThread]: Connection 'debug' was left open.
+[0m20:53:11.655976 [debug] [MainThread]: On debug: No close available on handle
+[0m20:53:11.656304 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023274EC9350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023274F731D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023274F12E00>]}
+[0m20:53:11.656695 [debug] [MainThread]: Flushing usage events
+[0m20:53:13.583064 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:56:46.780232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000252AEEB2270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000252ABD456D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000252B154FC50>]}
+
+
+============================== 20:56:46.784233 | 468712ea-2d57-4996-af31-51f0d2e029db ==============================
+[0m20:56:46.784233 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:56:46.784998 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m20:56:46.785490 [debug] [MainThread]: Tracking: tracking
+[0m20:56:46.809472 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m20:56:46.810504 [info ] [MainThread]: python version: 3.13.15
+[0m20:56:46.810992 [info ] [MainThread]: python path: C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\.venv\Scripts\python.exe
+[0m20:56:46.811402 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m20:56:47.319324 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:56:47.319810 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:56:47.320108 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:56:47.443101 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m20:56:47.443895 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m20:56:47.444380 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\dbt_project.yml
+[0m20:56:47.445293 [info ] [MainThread]: adapter type: snowflake
+[0m20:56:47.445708 [info ] [MainThread]: adapter version: 1.12.6
+[0m20:56:47.552183 [info ] [MainThread]: Configuration:
+[0m20:56:47.553233 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:56:47.553891 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:56:47.554602 [info ] [MainThread]: Required dependencies:
+[0m20:56:47.555360 [debug] [MainThread]: Executing "git --help"
+[0m20:56:47.615167 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:56:47.615659 [debug] [MainThread]: STDERR: "b''"
+[0m20:56:47.616045 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:56:47.616470 [info ] [MainThread]: Connection:
+[0m20:56:47.616834 [info ] [MainThread]:   account: ao15548.af-south-1.aws
+[0m20:56:47.617374 [info ] [MainThread]:   user: katlegocharity7
+[0m20:56:47.617914 [info ] [MainThread]:   database: FRAUD_DW
+[0m20:56:47.618390 [info ] [MainThread]:   warehouse: ELT_WH
+[0m20:56:47.618898 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m20:56:47.619352 [info ] [MainThread]:   schema: ANALYTICS
+[0m20:56:47.620269 [info ] [MainThread]:   authenticator: None
+[0m20:56:47.620845 [info ] [MainThread]:   oauth_client_id: None
+[0m20:56:47.621328 [info ] [MainThread]:   query_tag: None
+[0m20:56:47.621862 [info ] [MainThread]:   client_session_keep_alive: False
+[0m20:56:47.622576 [info ] [MainThread]:   host: None
+[0m20:56:47.623353 [info ] [MainThread]:   port: None
+[0m20:56:47.624347 [info ] [MainThread]:   proxy_host: None
+[0m20:56:47.625340 [info ] [MainThread]:   proxy_port: None
+[0m20:56:47.626166 [info ] [MainThread]:   protocol: None
+[0m20:56:47.626987 [info ] [MainThread]:   connect_retries: 1
+[0m20:56:47.628773 [info ] [MainThread]:   connect_timeout: None
+[0m20:56:47.630652 [info ] [MainThread]:   retry_on_database_errors: False
+[0m20:56:47.631377 [info ] [MainThread]:   retry_all: False
+[0m20:56:47.631918 [info ] [MainThread]:   insecure_mode: False
+[0m20:56:47.632407 [info ] [MainThread]:   revocation_check_mode: None
+[0m20:56:47.632981 [info ] [MainThread]:   reuse_connections: True
+[0m20:56:47.633532 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m20:56:47.634314 [info ] [MainThread]:   workload_identity_provider: None
+[0m20:56:47.634871 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m20:56:47.635525 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m20:56:47.636370 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m20:56:47.963633 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m20:56:47.965686 [debug] [MainThread]: Using snowflake connection "debug"
+[0m20:56:47.966013 [debug] [MainThread]: On debug: select 1 as id
+[0m20:56:47.966240 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:56:48.213395 [error] [Dummy-3   ]: Snowflake login failed message=Incorrect username or password was specified. [44daa42f-fb2b-4b6d-99f4-30a55bae989f]
+[0m20:56:48.215694 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m20:56:48.216392 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m20:56:48.227231 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m20:56:48.228041 [info ] [MainThread]: [31m1 check failed:[0m
+[0m20:56:48.228715 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to login: Login error: Incorrect username or password was specified. [44daa42f-fb2b-4b6d-99f4-30a55bae989f], code: 390100
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m20:56:48.230785 [debug] [MainThread]: Command `dbt debug` failed at 20:56:48.230565 after 1.78 seconds
+[0m20:56:48.231434 [debug] [MainThread]: Connection 'debug' was left open.
+[0m20:56:48.232359 [debug] [MainThread]: On debug: No close available on handle
+[0m20:56:48.233171 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000252C2669350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000252C27131D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000252C26B2E00>]}
+[0m20:56:48.233782 [debug] [MainThread]: Flushing usage events
+[0m20:56:49.646120 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:59:28.104479 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB5AED2270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB57D756D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB5D577C50>]}
+
+
+============================== 20:59:28.108581 | 7fc0a7c1-5ad9-4ed9-9dcc-330436534213 ==============================
+[0m20:59:28.108581 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:59:28.109371 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m20:59:28.109756 [debug] [MainThread]: Tracking: tracking
+[0m20:59:28.133602 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m20:59:28.158798 [info ] [MainThread]: python version: 3.13.15
+[0m20:59:28.162630 [info ] [MainThread]: python path: C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\.venv\Scripts\python.exe
+[0m20:59:28.167233 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m20:59:28.670285 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:59:28.670761 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:59:28.671110 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:59:28.797118 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m20:59:28.798053 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m20:59:28.798665 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\dbt_project.yml
+[0m20:59:28.799822 [info ] [MainThread]: adapter type: snowflake
+[0m20:59:28.800340 [info ] [MainThread]: adapter version: 1.12.6
+[0m20:59:28.907486 [info ] [MainThread]: Configuration:
+[0m20:59:28.908288 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:59:28.908870 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:59:28.909408 [info ] [MainThread]: Required dependencies:
+[0m20:59:28.909982 [debug] [MainThread]: Executing "git --help"
+[0m20:59:28.967135 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:59:28.973850 [debug] [MainThread]: STDERR: "b''"
+[0m20:59:28.974435 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:59:28.975353 [info ] [MainThread]: Connection:
+[0m20:59:28.975953 [info ] [MainThread]:   account: ao15548.af-south-1.aws
+[0m20:59:28.976540 [info ] [MainThread]:   user: katlegocharity7
+[0m20:59:28.977155 [info ] [MainThread]:   database: FRAUD_DW
+[0m20:59:28.977710 [info ] [MainThread]:   warehouse: ELT_WH
+[0m20:59:28.978296 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m20:59:28.978882 [info ] [MainThread]:   schema: ANALYTICS
+[0m20:59:28.979470 [info ] [MainThread]:   authenticator: externalbrowser
+[0m20:59:28.980011 [info ] [MainThread]:   oauth_client_id: None
+[0m20:59:28.980686 [info ] [MainThread]:   query_tag: None
+[0m20:59:28.981309 [info ] [MainThread]:   client_session_keep_alive: False
+[0m20:59:28.981722 [info ] [MainThread]:   host: None
+[0m20:59:28.982049 [info ] [MainThread]:   port: None
+[0m20:59:28.982396 [info ] [MainThread]:   proxy_host: None
+[0m20:59:28.982736 [info ] [MainThread]:   proxy_port: None
+[0m20:59:28.983121 [info ] [MainThread]:   protocol: None
+[0m20:59:28.983522 [info ] [MainThread]:   connect_retries: 1
+[0m20:59:28.983902 [info ] [MainThread]:   connect_timeout: None
+[0m20:59:28.984375 [info ] [MainThread]:   retry_on_database_errors: False
+[0m20:59:28.984857 [info ] [MainThread]:   retry_all: False
+[0m20:59:28.985497 [info ] [MainThread]:   insecure_mode: False
+[0m20:59:28.986215 [info ] [MainThread]:   revocation_check_mode: None
+[0m20:59:28.987096 [info ] [MainThread]:   reuse_connections: True
+[0m20:59:28.987863 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m20:59:28.988875 [info ] [MainThread]:   workload_identity_provider: None
+[0m20:59:28.989624 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m20:59:28.990412 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m20:59:28.992111 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m20:59:29.309184 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m20:59:29.311217 [debug] [MainThread]: Using snowflake connection "debug"
+[0m20:59:29.311541 [debug] [MainThread]: On debug: select 1 as id
+[0m20:59:29.311766 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:59:30.109245 [error] [Dummy-3   ]: Snowflake authenticator-request returned logical failure code=390190 message=There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m20:59:30.111536 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m20:59:30.112071 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m20:59:30.129028 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m20:59:30.129663 [info ] [MainThread]: [31m1 check failed:[0m
+[0m20:59:30.130230 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001 (08001): Failed to login: External browser SSO failed: Snowflake authenticator-request (logical failure): There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support., code: 390190
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m20:59:30.131328 [debug] [MainThread]: Command `dbt debug` failed at 20:59:30.131220 after 2.36 seconds
+[0m20:59:30.131624 [debug] [MainThread]: Connection 'debug' was left open.
+[0m20:59:30.132574 [debug] [MainThread]: On debug: No close available on handle
+[0m20:59:30.132964 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB6E639350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB6E6E31D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB6E686E00>]}
+[0m20:59:30.133460 [debug] [MainThread]: Flushing usage events
+[0m20:59:31.951471 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:12:24.571991 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021A66EE2270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021A63D856D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021A6957FC50>]}
+
+
+============================== 21:12:24.576061 | 2a0d3ab3-f103-47c2-8d5e-54847efa9f79 ==============================
+[0m21:12:24.576061 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:12:24.576669 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:12:24.577043 [debug] [MainThread]: Tracking: tracking
+[0m21:12:24.592183 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m21:12:24.592855 [info ] [MainThread]: python version: 3.13.15
+[0m21:12:24.593269 [info ] [MainThread]: python path: C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\.venv\Scripts\python.exe
+[0m21:12:24.593637 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:12:25.100281 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:12:25.100904 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:12:25.101299 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:12:25.223444 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m21:12:25.224168 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m21:12:25.224765 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\dbt_project.yml
+[0m21:12:25.225764 [info ] [MainThread]: adapter type: snowflake
+[0m21:12:25.226299 [info ] [MainThread]: adapter version: 1.12.6
+[0m21:12:25.326492 [info ] [MainThread]: Configuration:
+[0m21:12:25.327455 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:12:25.328231 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:12:25.328960 [info ] [MainThread]: Required dependencies:
+[0m21:12:25.329640 [debug] [MainThread]: Executing "git --help"
+[0m21:12:25.392553 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:12:25.393154 [debug] [MainThread]: STDERR: "b''"
+[0m21:12:25.393581 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:12:25.394143 [info ] [MainThread]: Connection:
+[0m21:12:25.394918 [info ] [MainThread]:   account: ao15548.af-south-1.aws
+[0m21:12:25.395339 [info ] [MainThread]:   user: katlegocharity7
+[0m21:12:25.395666 [info ] [MainThread]:   database: FRAUD_DW
+[0m21:12:25.396052 [info ] [MainThread]:   warehouse: ELT_WH
+[0m21:12:25.396507 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m21:12:25.397244 [info ] [MainThread]:   schema: ANALYTICS
+[0m21:12:25.397783 [info ] [MainThread]:   authenticator: None
+[0m21:12:25.398339 [info ] [MainThread]:   oauth_client_id: None
+[0m21:12:25.398926 [info ] [MainThread]:   query_tag: None
+[0m21:12:25.399468 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:12:25.400044 [info ] [MainThread]:   host: None
+[0m21:12:25.400543 [info ] [MainThread]:   port: None
+[0m21:12:25.401063 [info ] [MainThread]:   proxy_host: None
+[0m21:12:25.401557 [info ] [MainThread]:   proxy_port: None
+[0m21:12:25.402136 [info ] [MainThread]:   protocol: None
+[0m21:12:25.403039 [info ] [MainThread]:   connect_retries: 1
+[0m21:12:25.403624 [info ] [MainThread]:   connect_timeout: None
+[0m21:12:25.404139 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:12:25.404851 [info ] [MainThread]:   retry_all: False
+[0m21:12:25.405592 [info ] [MainThread]:   insecure_mode: False
+[0m21:12:25.406974 [info ] [MainThread]:   revocation_check_mode: None
+[0m21:12:25.408633 [info ] [MainThread]:   reuse_connections: True
+[0m21:12:25.409207 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:12:25.409731 [info ] [MainThread]:   workload_identity_provider: None
+[0m21:12:25.410487 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m21:12:25.411213 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:12:25.412225 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:12:25.742163 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:12:25.744279 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:12:25.744608 [debug] [MainThread]: On debug: select 1 as id
+[0m21:12:25.744831 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:12:26.092795 [error] [Dummy-3   ]: Snowflake login failed message=Incorrect username or password was specified. [05020285-b9c8-4df7-b8df-801b8da5353d]
+[0m21:12:26.094569 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m21:12:26.094866 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m21:12:26.103730 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:12:26.104552 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:12:26.106191 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to login: Login error: Incorrect username or password was specified. [05020285-b9c8-4df7-b8df-801b8da5353d], code: 390100
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:12:26.107825 [debug] [MainThread]: Command `dbt debug` failed at 21:12:26.107693 after 1.87 seconds
+[0m21:12:26.108529 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:12:26.109300 [debug] [MainThread]: On debug: No close available on handle
+[0m21:12:26.110042 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021A7A629350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021A7A6D31D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021A7A676E00>]}
+[0m21:12:26.111026 [debug] [MainThread]: Flushing usage events
+[0m21:12:27.628070 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:15:07.248749 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F6B956270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F688156D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F6E007C50>]}
+
+
+============================== 21:15:07.254782 | 5df66c57-380b-4c65-827d-260ba13713f5 ==============================
+[0m21:15:07.254782 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:15:07.256151 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug --profiles-dir C:\\Users\\Admin\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:15:07.256500 [debug] [MainThread]: Tracking: tracking
+[0m21:15:07.276027 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m21:15:07.276906 [info ] [MainThread]: python version: 3.13.15
+[0m21:15:07.277550 [info ] [MainThread]: python path: C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\.venv\Scripts\python.exe
+[0m21:15:07.278012 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:15:07.784688 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:15:07.785182 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:15:07.785472 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:15:07.912151 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m21:15:07.913166 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m21:15:07.913791 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\dbt_project.yml
+[0m21:15:07.914810 [info ] [MainThread]: adapter type: snowflake
+[0m21:15:07.915526 [info ] [MainThread]: adapter version: 1.12.6
+[0m21:15:08.020175 [info ] [MainThread]: Configuration:
+[0m21:15:08.020855 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:15:08.021435 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:15:08.021837 [info ] [MainThread]: Required dependencies:
+[0m21:15:08.022252 [debug] [MainThread]: Executing "git --help"
+[0m21:15:08.088683 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:15:08.089199 [debug] [MainThread]: STDERR: "b''"
+[0m21:15:08.089597 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:15:08.090109 [info ] [MainThread]: Connection:
+[0m21:15:08.090689 [info ] [MainThread]:   account: ao15548.af-south-1.aws
+[0m21:15:08.091204 [info ] [MainThread]:   user: katlegocharity7
+[0m21:15:08.091663 [info ] [MainThread]:   database: FRAUD_DW
+[0m21:15:08.092022 [info ] [MainThread]:   warehouse: ELT_WH
+[0m21:15:08.092353 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m21:15:08.092702 [info ] [MainThread]:   schema: ANALYTICS
+[0m21:15:08.093074 [info ] [MainThread]:   authenticator: None
+[0m21:15:08.093429 [info ] [MainThread]:   oauth_client_id: None
+[0m21:15:08.093788 [info ] [MainThread]:   query_tag: None
+[0m21:15:08.094276 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:15:08.094837 [info ] [MainThread]:   host: None
+[0m21:15:08.095617 [info ] [MainThread]:   port: None
+[0m21:15:08.096357 [info ] [MainThread]:   proxy_host: None
+[0m21:15:08.097237 [info ] [MainThread]:   proxy_port: None
+[0m21:15:08.097858 [info ] [MainThread]:   protocol: None
+[0m21:15:08.098434 [info ] [MainThread]:   connect_retries: 1
+[0m21:15:08.098950 [info ] [MainThread]:   connect_timeout: None
+[0m21:15:08.099427 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:15:08.099893 [info ] [MainThread]:   retry_all: False
+[0m21:15:08.100686 [info ] [MainThread]:   insecure_mode: False
+[0m21:15:08.102131 [info ] [MainThread]:   revocation_check_mode: None
+[0m21:15:08.102969 [info ] [MainThread]:   reuse_connections: True
+[0m21:15:08.104740 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:15:08.105524 [info ] [MainThread]:   workload_identity_provider: None
+[0m21:15:08.106064 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m21:15:08.106696 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:15:08.107697 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:15:08.437069 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:15:08.439228 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:15:08.439568 [debug] [MainThread]: On debug: select 1 as id
+[0m21:15:08.439798 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:15:08.703449 [error] [Dummy-3   ]: Snowflake login failed message=Incorrect username or password was specified. [698dbf7b-77c3-425b-8e3b-4ddab807fb6b]
+[0m21:15:08.705590 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m21:15:08.706305 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m21:15:08.716981 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:15:08.718226 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:15:08.719739 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to login: Login error: Incorrect username or password was specified. [698dbf7b-77c3-425b-8e3b-4ddab807fb6b], code: 390100
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:15:08.721105 [debug] [MainThread]: Command `dbt debug` failed at 21:15:08.720977 after 1.68 seconds
+[0m21:15:08.721402 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:15:08.721646 [debug] [MainThread]: On debug: No close available on handle
+[0m21:15:08.721997 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F7F0A9350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F7F15B1D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F7F0F6E00>]}
+[0m21:15:08.722672 [debug] [MainThread]: Flushing usage events
+[0m21:15:10.136572 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:19:03.867670 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022466222270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224630C56D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224688BFC50>]}
+
+
+============================== 21:19:03.875284 | 4cea9f35-9179-496f-864c-fd1576e090e5 ==============================
+[0m21:19:03.875284 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:19:03.876628 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:19:03.877410 [debug] [MainThread]: Tracking: tracking
+[0m21:19:03.902029 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m21:19:03.903638 [info ] [MainThread]: python version: 3.13.15
+[0m21:19:03.904457 [info ] [MainThread]: python path: C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\.venv\Scripts\python.exe
+[0m21:19:03.904996 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:19:04.407377 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:19:04.407908 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:19:04.408209 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:19:04.526322 [error] [MainThread]:  adapter: Invalid profile: 'user' is a required property.
+[0m21:19:04.532669 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m21:19:04.533669 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m21:19:04.534465 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\dbt_project.yml
+[0m21:19:04.536096 [info ] [MainThread]: adapter type: snowflake
+[0m21:19:04.536854 [info ] [MainThread]: adapter version: 1.12.6
+[0m21:19:04.707042 [info ] [MainThread]: Configuration:
+[0m21:19:04.707725 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:19:04.708262 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:19:04.708737 [info ] [MainThread]: Required dependencies:
+[0m21:19:04.709294 [debug] [MainThread]: Executing "git --help"
+[0m21:19:04.768669 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:19:04.769660 [debug] [MainThread]: STDERR: "b''"
+[0m21:19:04.770193 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:19:04.771325 [info ] [MainThread]: Connection:
+[0m21:19:04.771765 [info ] [MainThread]:   account: ao15548.af-south-1.aws
+[0m21:19:04.772122 [info ] [MainThread]:   user: None
+[0m21:19:04.772496 [info ] [MainThread]:   database: FRAUD_DW
+[0m21:19:04.772854 [info ] [MainThread]:   warehouse: ELT_WH
+[0m21:19:04.773223 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m21:19:04.773569 [info ] [MainThread]:   schema: ANALYTICS
+[0m21:19:04.773912 [info ] [MainThread]:   authenticator: None
+[0m21:19:04.774237 [info ] [MainThread]:   oauth_client_id: None
+[0m21:19:04.774554 [info ] [MainThread]:   query_tag: None
+[0m21:19:04.774888 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:19:04.775239 [info ] [MainThread]:   host: None
+[0m21:19:04.775563 [info ] [MainThread]:   port: None
+[0m21:19:04.776324 [info ] [MainThread]:   proxy_host: None
+[0m21:19:04.777169 [info ] [MainThread]:   proxy_port: None
+[0m21:19:04.777671 [info ] [MainThread]:   protocol: None
+[0m21:19:04.778270 [info ] [MainThread]:   connect_retries: 1
+[0m21:19:04.778717 [info ] [MainThread]:   connect_timeout: None
+[0m21:19:04.779149 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:19:04.779630 [info ] [MainThread]:   retry_all: False
+[0m21:19:04.779959 [info ] [MainThread]:   insecure_mode: False
+[0m21:19:04.780348 [info ] [MainThread]:   revocation_check_mode: None
+[0m21:19:04.780691 [info ] [MainThread]:   reuse_connections: True
+[0m21:19:04.781099 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:19:04.781683 [info ] [MainThread]:   workload_identity_provider: None
+[0m21:19:04.782973 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m21:19:04.784688 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:19:04.786386 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:19:05.109214 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:19:05.111294 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:19:05.111613 [debug] [MainThread]: On debug: select 1 as id
+[0m21:19:05.111844 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:19:05.120496 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m21:19:05.121146 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m21:19:05.132792 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:19:05.133582 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:19:05.134233 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  000007: Configuration error: Configuration validation failed (1 issue(s)): user: Missing required parameter 'user'
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:19:05.135896 [debug] [MainThread]: Command `dbt debug` failed at 21:19:05.135754 after 1.62 seconds
+[0m21:19:05.136247 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:19:05.136536 [debug] [MainThread]: On debug: No close available on handle
+[0m21:19:05.136834 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224799A9350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022479A531D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224799EAE00>]}
+[0m21:19:05.137264 [debug] [MainThread]: Flushing usage events
+[0m21:19:06.635182 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:20:06.110384 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD6E262270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD6B1456D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD70907C50>]}
+
+
+============================== 21:20:06.114856 | e333ee2a-e6e7-44d8-b521-4b93de1b6e52 ==============================
+[0m21:20:06.114856 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:20:06.116720 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:20:06.117142 [debug] [MainThread]: Tracking: tracking
+[0m21:20:06.136928 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m21:20:06.137773 [info ] [MainThread]: python version: 3.13.15
+[0m21:20:06.138418 [info ] [MainThread]: python path: C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\.venv\Scripts\python.exe
+[0m21:20:06.139010 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:20:06.677292 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:20:06.677833 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:20:06.678155 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:20:06.818079 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m21:20:06.819126 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m21:20:06.819817 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\dbt_project.yml
+[0m21:20:06.821035 [info ] [MainThread]: adapter type: snowflake
+[0m21:20:06.821735 [info ] [MainThread]: adapter version: 1.12.6
+[0m21:20:06.927773 [info ] [MainThread]: Configuration:
+[0m21:20:06.928996 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:20:06.929787 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:20:06.930469 [info ] [MainThread]: Required dependencies:
+[0m21:20:06.931158 [debug] [MainThread]: Executing "git --help"
+[0m21:20:06.986494 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:20:06.987484 [debug] [MainThread]: STDERR: "b''"
+[0m21:20:06.987995 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:20:06.988653 [info ] [MainThread]: Connection:
+[0m21:20:06.989536 [info ] [MainThread]:   account: ao15548.af-south-1.aws
+[0m21:20:06.990102 [info ] [MainThread]:   user: KATLEGOCHARITY7@GMAIL.COM
+[0m21:20:06.991145 [info ] [MainThread]:   database: FRAUD_DW
+[0m21:20:06.991886 [info ] [MainThread]:   warehouse: ELT_WH
+[0m21:20:06.992406 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m21:20:06.993005 [info ] [MainThread]:   schema: ANALYTICS
+[0m21:20:06.993584 [info ] [MainThread]:   authenticator: None
+[0m21:20:06.994272 [info ] [MainThread]:   oauth_client_id: None
+[0m21:20:06.995088 [info ] [MainThread]:   query_tag: None
+[0m21:20:06.995842 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:20:06.996333 [info ] [MainThread]:   host: None
+[0m21:20:06.996788 [info ] [MainThread]:   port: None
+[0m21:20:06.997298 [info ] [MainThread]:   proxy_host: None
+[0m21:20:06.997774 [info ] [MainThread]:   proxy_port: None
+[0m21:20:06.998251 [info ] [MainThread]:   protocol: None
+[0m21:20:06.998886 [info ] [MainThread]:   connect_retries: 1
+[0m21:20:06.999457 [info ] [MainThread]:   connect_timeout: None
+[0m21:20:07.000027 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:20:07.001391 [info ] [MainThread]:   retry_all: False
+[0m21:20:07.002995 [info ] [MainThread]:   insecure_mode: False
+[0m21:20:07.003700 [info ] [MainThread]:   revocation_check_mode: None
+[0m21:20:07.004130 [info ] [MainThread]:   reuse_connections: True
+[0m21:20:07.004885 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:20:07.005689 [info ] [MainThread]:   workload_identity_provider: None
+[0m21:20:07.006550 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m21:20:07.006957 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:20:07.007691 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:20:07.361970 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:20:07.364564 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:20:07.365002 [debug] [MainThread]: On debug: select 1 as id
+[0m21:20:07.365283 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:20:09.185622 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.820 seconds
+[0m21:20:09.191668 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:20:09.192973 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:20:09.195265 [debug] [MainThread]: Command `dbt debug` succeeded at 21:20:09.195015 after 3.31 seconds
+[0m21:20:09.195896 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:20:09.196770 [debug] [MainThread]: On debug: Close
+[0m21:20:09.451608 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD01A19350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD01AC31D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD01613460>]}
+[0m21:20:09.452694 [debug] [MainThread]: Flushing usage events
+[0m21:20:10.884759 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:20:32.976152 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026673A36270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266709356D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026676137C50>]}
+
+
+============================== 21:20:32.980551 | 34054d67-4393-4372-8bda-a10911ce6594 ==============================
+[0m21:20:32.980551 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:20:32.981459 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt snapshot', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:20:32.981798 [debug] [MainThread]: Tracking: tracking
+[0m21:20:33.486991 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:20:33.487483 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:20:33.487786 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:20:33.825534 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '34054d67-4393-4372-8bda-a10911ce6594', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026673F5B230>]}
+[0m21:20:33.889256 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '34054d67-4393-4372-8bda-a10911ce6594', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026671F7E7A0>]}
+[0m21:20:33.890517 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:20:34.215929 [debug] [MainThread]: checksum: 8c3116d36c2346db31dac78ae3a1b3c5405e2e424750dcfef903d787ec76e88a, vars: {}, profile: fraud_dw, target: dev, version: 1.13.0b1
+[0m21:20:34.217006 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m21:20:34.217496 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '34054d67-4393-4372-8bda-a10911ce6594', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002667FD9A250>]}
+[0m21:20:35.771324 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '34054d67-4393-4372-8bda-a10911ce6594', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002667FCDBA70>]}
+[0m21:20:35.884648 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:20:35.890257 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:20:35.911712 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:20:35.927052 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '34054d67-4393-4372-8bda-a10911ce6594', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026607BFB930>]}
+[0m21:20:35.927576 [info ] [MainThread]: Found 5 models, 1 snapshot, 1 test, 5 sources, 568 macros
+[0m21:20:35.928120 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '34054d67-4393-4372-8bda-a10911ce6594', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026607C28870>]}
+[0m21:20:35.930421 [info ] [MainThread]: 
+[0m21:20:35.931014 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:20:35.931493 [info ] [MainThread]: 
+[0m21:20:35.932228 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:20:35.933375 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW'
+[0m21:20:35.945449 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW"
+[0m21:20:35.946008 [debug] [ThreadPool]: On list_FRAUD_DW: show terse schemas in database FRAUD_DW
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW"} */
+[0m21:20:35.946539 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:20:37.820667 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.874 seconds
+[0m21:20:37.829938 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS'
+[0m21:20:37.830960 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS'
+[0m21:20:37.844551 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:20:37.844942 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show objects in FRAUD_DW.ANALYTICS_ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */;
+[0m21:20:37.845300 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:20:37.846893 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:20:37.847678 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show objects in FRAUD_DW.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */;
+[0m21:20:37.848110 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:20:38.127192 [debug] [ThreadPool]: Snowflake adapter: Snowflake query id: 01c93f28-000d-2851-0000-ba0d0001aade
+[0m21:20:38.127637 [debug] [ThreadPool]: Snowflake adapter: Snowflake error: 002043 (02000): SQL compilation error:
+Object does not exist, or operation cannot be performed. (request_id=4ac425c9-c19a-43e5-8684-65c15941f0a6, sfqid=01c93f28-000d-2851-0000-ba0d0001aade)
+[0m21:20:38.128076 [debug] [ThreadPool]: Snowflake adapter: Error running SQL: macro list_relations_without_caching
+[0m21:20:38.128333 [debug] [ThreadPool]: Snowflake adapter: Rolling back transaction.
+[0m21:20:38.130246 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.282 seconds
+[0m21:20:38.138581 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:20:38.138930 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */
+[0m21:20:38.331383 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.192 seconds
+[0m21:20:38.336832 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '34054d67-4393-4372-8bda-a10911ce6594', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026607D04650>]}
+[0m21:20:38.344912 [debug] [Thread-1 (]: Began running node snapshot.banking_fraud_dbt.snap_customers
+[0m21:20:38.345480 [info ] [Thread-1 (]: 1 of 1 START snapshot ANALYTICS.snap_customers ................................. [RUN]
+[0m21:20:38.346254 [debug] [Thread-1 (]: Acquiring new snowflake connection 'snapshot.banking_fraud_dbt.snap_customers'
+[0m21:20:38.346599 [debug] [Thread-1 (]: Began compiling node snapshot.banking_fraud_dbt.snap_customers
+[0m21:20:38.358400 [debug] [Thread-1 (]: Writing injected SQL for node "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:20:38.361525 [debug] [Thread-1 (]: Began executing node snapshot.banking_fraud_dbt.snap_customers
+[0m21:20:38.469741 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:20:38.470684 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: select * from (
+        
+    
+
+    select *,
+        md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as varchar ), '')
+        ) as dbt_scd_id,
+        to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+        to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+        
+  
+  coalesce(nullif(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())), to_timestamp_ntz(convert_timezone('UTC', current_timestamp()))), null)
+  as dbt_valid_to
+from (
+        
+
+select customer_id, full_name, email, address, risk_tier, created_at from FRAUD_DW.RAW.raw_customers
+    ) sbq
+
+
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:20:38.471258 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m21:20:39.151878 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.680 seconds
+[0m21:20:39.156233 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:20:39.156623 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:20:39.356041 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.199 seconds
+[0m21:20:39.357724 [debug] [Thread-1 (]: Writing runtime sql for node "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:20:39.360834 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:20:39.361458 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: create transient table FRAUD_DW.ANALYTICS.snap_customers
+    
+
+    
+    
+    
+    
+    as (
+    
+
+    select *,
+        md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as varchar ), '')
+        ) as dbt_scd_id,
+        to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+        to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+        
+  
+  coalesce(nullif(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())), to_timestamp_ntz(convert_timezone('UTC', current_timestamp()))), null)
+  as dbt_valid_to
+from (
+        
+
+select customer_id, full_name, email, address, risk_tier, created_at from FRAUD_DW.RAW.raw_customers
+    ) sbq
+
+
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */;
+[0m21:20:40.072022 [debug] [Thread-1 (]: SQL status: SUCCESS 250 in 0.710 seconds
+[0m21:20:40.098259 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '34054d67-4393-4372-8bda-a10911ce6594', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026607C8A620>]}
+[0m21:20:40.099073 [info ] [Thread-1 (]: 1 of 1 OK snapshotted ANALYTICS.snap_customers ................................. [[32mSUCCESS 250[0m in 1.75s]
+[0m21:20:40.100439 [debug] [Thread-1 (]: Finished running node snapshot.banking_fraud_dbt.snap_customers
+[0m21:20:40.103030 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:20:40.103395 [debug] [MainThread]: Connection 'list_FRAUD_DW' was left open.
+[0m21:20:40.103722 [debug] [MainThread]: On list_FRAUD_DW: Close
+[0m21:20:40.273397 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS' was left open.
+[0m21:20:40.274485 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS: Close
+[0m21:20:40.477864 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS' was left open.
+[0m21:20:40.478598 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: Close
+[0m21:20:40.682635 [debug] [MainThread]: Connection 'snapshot.banking_fraud_dbt.snap_customers' was left open.
+[0m21:20:40.683491 [debug] [MainThread]: On snapshot.banking_fraud_dbt.snap_customers: Close
+[0m21:20:40.786177 [info ] [MainThread]: 
+[0m21:20:40.787051 [info ] [MainThread]: Finished running 1 snapshot in 0 hours 0 minutes and 4.85 seconds (4.85s).
+[0m21:20:40.788234 [debug] [MainThread]: Command end result
+[0m21:20:40.829964 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:20:40.834010 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:20:40.836614 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:20:40.846349 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\run_results.json
+[0m21:20:40.847120 [info ] [MainThread]: 
+[0m21:20:40.847848 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:20:40.848405 [info ] [MainThread]: 
+[0m21:20:40.848957 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m21:20:40.850235 [debug] [MainThread]: Command `dbt snapshot` succeeded at 21:20:40.850125 after 8.06 seconds
+[0m21:20:40.850569 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026607D52710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026607C23530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266079DFC50>]}
+[0m21:20:40.850901 [debug] [MainThread]: Flushing usage events
+[0m21:20:42.218674 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:20:58.262151 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002717CE32270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027179D456D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002717F527C50>]}
+
+
+============================== 21:20:58.266748 | 6076663b-0877-4478-af48-c87c94a5c27b ==============================
+[0m21:20:58.266748 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:20:58.268331 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:20:58.268751 [debug] [MainThread]: Tracking: tracking
+[0m21:20:58.812546 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:20:58.813199 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:20:58.813532 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:20:59.075885 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002717D34B230>]}
+[0m21:20:59.144057 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002717B3727A0>]}
+[0m21:20:59.145319 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:20:59.484930 [debug] [MainThread]: checksum: 8c3116d36c2346db31dac78ae3a1b3c5405e2e424750dcfef903d787ec76e88a, vars: {}, profile: fraud_dw, target: dev, version: 1.13.0b1
+[0m21:20:59.648408 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m21:20:59.648817 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m21:20:59.649054 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m21:20:59.658131 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027110C52B50>]}
+[0m21:20:59.820102 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:20:59.822893 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:20:59.841450 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:20:59.853889 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027110BC6F30>]}
+[0m21:20:59.854377 [info ] [MainThread]: Found 5 models, 1 snapshot, 1 test, 5 sources, 568 macros
+[0m21:20:59.854830 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027110EA0BB0>]}
+[0m21:20:59.856938 [info ] [MainThread]: 
+[0m21:20:59.857569 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:20:59.857997 [info ] [MainThread]: 
+[0m21:20:59.858791 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:20:59.864607 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW'
+[0m21:20:59.880189 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW"
+[0m21:20:59.880656 [debug] [ThreadPool]: On list_FRAUD_DW: show terse schemas in database FRAUD_DW
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW"} */
+[0m21:20:59.880930 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:21:01.682757 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.802 seconds
+[0m21:21:01.689820 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_FRAUD_DW, now create_FRAUD_DW_ANALYTICS_ANALYTICS)
+[0m21:21:01.690373 [debug] [ThreadPool]: Creating schema "database: "FRAUD_DW"
+schema: "ANALYTICS_ANALYTICS"
+"
+[0m21:21:01.695378 [debug] [ThreadPool]: Using snowflake connection "create_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:21:01.695828 [debug] [ThreadPool]: On create_FRAUD_DW_ANALYTICS_ANALYTICS: create schema if not exists FRAUD_DW.ANALYTICS_ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "create_FRAUD_DW_ANALYTICS_ANALYTICS"} */
+[0m21:21:01.808467 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.112 seconds
+[0m21:21:01.815020 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS'
+[0m21:21:01.826151 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:21:01.826563 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show objects in FRAUD_DW.ANALYTICS_ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */;
+[0m21:21:01.826859 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:21:01.828055 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS'
+[0m21:21:01.829426 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:21:01.829734 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show objects in FRAUD_DW.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */;
+[0m21:21:01.829982 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:21:02.087774 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.261 seconds
+[0m21:21:02.090624 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.261 seconds
+[0m21:21:02.096690 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:21:02.097692 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS_ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */
+[0m21:21:02.102890 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:21:02.103214 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */
+[0m21:21:02.194704 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.097 seconds
+[0m21:21:02.195918 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.092 seconds
+[0m21:21:02.203943 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027110EDAF70>]}
+[0m21:21:02.208566 [debug] [Thread-4 (]: Began running node model.banking_fraud_dbt.fct_transactions
+[0m21:21:02.209109 [debug] [Thread-3 (]: Began running node model.banking_fraud_dbt.dim_merchant
+[0m21:21:02.209512 [debug] [Thread-1 (]: Began running node model.banking_fraud_dbt.dim_card
+[0m21:21:02.210011 [info ] [Thread-4 (]: 4 of 5 START sql table model ANALYTICS_ANALYTICS.fct_transactions .............. [RUN]
+[0m21:21:02.211268 [debug] [Thread-2 (]: Began running node model.banking_fraud_dbt.dim_customer
+[0m21:21:02.210693 [info ] [Thread-3 (]: 3 of 5 START sql table model ANALYTICS_ANALYTICS.dim_merchant .................. [RUN]
+[0m21:21:02.212524 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.banking_fraud_dbt.fct_transactions'
+[0m21:21:02.211798 [info ] [Thread-1 (]: 1 of 5 START sql table model ANALYTICS_ANALYTICS.dim_card ...................... [RUN]
+[0m21:21:02.213107 [info ] [Thread-2 (]: 2 of 5 START sql table model ANALYTICS_ANALYTICS.dim_customer .................. [RUN]
+[0m21:21:02.213899 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.banking_fraud_dbt.dim_merchant'
+[0m21:21:02.214359 [debug] [Thread-4 (]: Began compiling node model.banking_fraud_dbt.fct_transactions
+[0m21:21:02.214840 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.banking_fraud_dbt.dim_card'
+[0m21:21:02.215302 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.banking_fraud_dbt.dim_customer'
+[0m21:21:02.215654 [debug] [Thread-3 (]: Began compiling node model.banking_fraud_dbt.dim_merchant
+[0m21:21:02.221123 [debug] [Thread-4 (]: Writing injected SQL for node "model.banking_fraud_dbt.fct_transactions"
+[0m21:21:02.221483 [debug] [Thread-1 (]: Began compiling node model.banking_fraud_dbt.dim_card
+[0m21:21:02.221904 [debug] [Thread-2 (]: Began compiling node model.banking_fraud_dbt.dim_customer
+[0m21:21:02.223525 [debug] [Thread-3 (]: Writing injected SQL for node "model.banking_fraud_dbt.dim_merchant"
+[0m21:21:02.227002 [debug] [Thread-1 (]: Writing injected SQL for node "model.banking_fraud_dbt.dim_card"
+[0m21:21:02.232280 [debug] [Thread-2 (]: Writing injected SQL for node "model.banking_fraud_dbt.dim_customer"
+[0m21:21:02.234539 [debug] [Thread-4 (]: Began executing node model.banking_fraud_dbt.fct_transactions
+[0m21:21:02.272825 [debug] [Thread-2 (]: Began executing node model.banking_fraud_dbt.dim_customer
+[0m21:21:02.284732 [debug] [Thread-4 (]: Writing runtime sql for node "model.banking_fraud_dbt.fct_transactions"
+[0m21:21:02.285755 [debug] [Thread-3 (]: Began executing node model.banking_fraud_dbt.dim_merchant
+[0m21:21:02.290130 [debug] [Thread-2 (]: Writing runtime sql for node "model.banking_fraud_dbt.dim_customer"
+[0m21:21:02.291104 [debug] [Thread-3 (]: Writing runtime sql for node "model.banking_fraud_dbt.dim_merchant"
+[0m21:21:02.291811 [debug] [Thread-1 (]: Began executing node model.banking_fraud_dbt.dim_card
+[0m21:21:02.294875 [debug] [Thread-1 (]: Writing runtime sql for node "model.banking_fraud_dbt.dim_card"
+[0m21:21:02.296758 [debug] [Thread-1 (]: Using snowflake connection "model.banking_fraud_dbt.dim_card"
+[0m21:21:02.297402 [debug] [Thread-1 (]: On model.banking_fraud_dbt.dim_card: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.dim_card
+    
+
+    
+    
+    
+    
+    as (﻿select card_id, customer_id, card_last4, card_network, status, issued_at
+from FRAUD_DW.RAW.raw_cards
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.dim_card"} */;
+[0m21:21:02.297863 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m21:21:02.298725 [debug] [Thread-2 (]: Using snowflake connection "model.banking_fraud_dbt.dim_customer"
+[0m21:21:02.299828 [debug] [Thread-4 (]: Using snowflake connection "model.banking_fraud_dbt.fct_transactions"
+[0m21:21:02.300309 [debug] [Thread-2 (]: On model.banking_fraud_dbt.dim_customer: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.dim_customer
+    
+
+    
+    
+    
+    
+    as (﻿select customer_id, full_name, email, address, risk_tier, dbt_valid_from, dbt_valid_to, (dbt_valid_to is null) as is_current
+from FRAUD_DW.ANALYTICS.snap_customers
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.dim_customer"} */;
+[0m21:21:02.300725 [debug] [Thread-4 (]: On model.banking_fraud_dbt.fct_transactions: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.fct_transactions
+    
+
+    
+    
+    
+    
+    as (﻿select transaction_id, card_id, customer_id, merchant_id, amount, currency, tx_ts,
+       tx_count_2m, avg_card_amount, velocity_flag, amount_spike_flag, high_risk_merchant_flag, fraud_decision
+from FRAUD_DW.RAW.raw_transactions_scored
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.fct_transactions"} */;
+[0m21:21:02.301411 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m21:21:02.302222 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m21:21:02.303698 [debug] [Thread-3 (]: Using snowflake connection "model.banking_fraud_dbt.dim_merchant"
+[0m21:21:02.304708 [debug] [Thread-3 (]: On model.banking_fraud_dbt.dim_merchant: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.dim_merchant
+    
+
+    
+    
+    
+    
+    as (﻿select merchant_id, merchant_name, category, country, is_high_risk
+from FRAUD_DW.RAW.raw_merchants
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.dim_merchant"} */;
+[0m21:21:02.305174 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m21:21:02.711647 [debug] [Thread-4 (]: Snowflake adapter: Snowflake query id: 01c93f29-000d-2851-0000-ba0d0001ab0a
+[0m21:21:02.712355 [debug] [Thread-4 (]: Snowflake adapter: Snowflake error: 001003 (42000): SQL compilation error:
+syntax error line 8 at position 8 unexpected '﻿s'. (request_id=a1c811b6-def3-4aa5-9173-ec151f831d35, sfqid=01c93f29-000d-2851-0000-ba0d0001ab0a)
+[0m21:21:02.714280 [debug] [Thread-3 (]: Snowflake adapter: Snowflake query id: 01c93f29-000d-2851-0000-ba0d0001ab16
+[0m21:21:02.714708 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c93f29-000d-2851-0000-ba0d0001ab12
+[0m21:21:02.715014 [debug] [Thread-3 (]: Snowflake adapter: Snowflake error: 001003 (42000): SQL compilation error:
+syntax error line 8 at position 8 unexpected '﻿s'. (request_id=c79482c1-fea0-4d71-8c84-b53c6df957e5, sfqid=01c93f29-000d-2851-0000-ba0d0001ab16)
+[0m21:21:02.715602 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 001003 (42000): SQL compilation error:
+syntax error line 8 at position 8 unexpected '﻿s'.
+syntax error line 8 at position 120 unexpected 'as'. (request_id=bf7a42a0-0ab8-4736-8f80-d59864b2caee, sfqid=01c93f29-000d-2851-0000-ba0d0001ab12)
+[0m21:21:02.715959 [debug] [Thread-1 (]: Snowflake adapter: Snowflake query id: 01c93f29-000d-2851-0000-ba0d0001ab0e
+[0m21:21:02.718319 [debug] [Thread-1 (]: Snowflake adapter: Snowflake error: 001003 (42000): SQL compilation error:
+syntax error line 8 at position 8 unexpected '﻿s'. (request_id=cda4d314-40b8-40c5-bbfb-7d2c0c1e2032, sfqid=01c93f29-000d-2851-0000-ba0d0001ab0e)
+[0m21:21:02.743063 [debug] [Thread-3 (]: Database Error in model dim_merchant (models\dim_merchant.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=c79482c1-fea0-4d71-8c84-b53c6df957e5, sfqid=01c93f29-000d-2851-0000-ba0d0001ab16)
+  compiled code at target\run\banking_fraud_dbt\models\dim_merchant.sql
+[0m21:21:02.751193 [debug] [Thread-1 (]: Database Error in model dim_card (models\dim_card.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=cda4d314-40b8-40c5-bbfb-7d2c0c1e2032, sfqid=01c93f29-000d-2851-0000-ba0d0001ab0e)
+  compiled code at target\run\banking_fraud_dbt\models\dim_card.sql
+[0m21:21:02.758747 [debug] [Thread-2 (]: Database Error in model dim_customer (models\dim_customer.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'.
+  syntax error line 8 at position 120 unexpected 'as'. (request_id=bf7a42a0-0ab8-4736-8f80-d59864b2caee, sfqid=01c93f29-000d-2851-0000-ba0d0001ab12)
+  compiled code at target\run\banking_fraud_dbt\models\dim_customer.sql
+[0m21:21:02.759942 [debug] [Thread-4 (]: Database Error in model fct_transactions (models\fct_transactions.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=a1c811b6-def3-4aa5-9173-ec151f831d35, sfqid=01c93f29-000d-2851-0000-ba0d0001ab0a)
+  compiled code at target\run\banking_fraud_dbt\models\fct_transactions.sql
+[0m21:21:02.760673 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271110E4290>]}
+[0m21:21:02.761655 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271110B4260>]}
+[0m21:21:02.761350 [error] [Thread-3 (]: 3 of 5 ERROR creating sql table model ANALYTICS_ANALYTICS.dim_merchant ......... [[31mERROR[0m in 0.53s]
+[0m21:21:02.762100 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027110EF37F0>]}
+[0m21:21:02.763195 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6076663b-0877-4478-af48-c87c94a5c27b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000271110A4050>]}
+[0m21:21:02.762820 [error] [Thread-1 (]: 1 of 5 ERROR creating sql table model ANALYTICS_ANALYTICS.dim_card ............. [[31mERROR[0m in 0.54s]
+[0m21:21:02.764370 [debug] [Thread-3 (]: Finished running node model.banking_fraud_dbt.dim_merchant
+[0m21:21:02.766409 [debug] [Thread-1 (]: Finished running node model.banking_fraud_dbt.dim_card
+[0m21:21:02.767121 [debug] [Thread-7 (]: Marking all children of 'model.banking_fraud_dbt.dim_merchant' to be skipped because of status 'error'.  Reason: Database Error in model dim_merchant (models\dim_merchant.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=c79482c1-fea0-4d71-8c84-b53c6df957e5, sfqid=01c93f29-000d-2851-0000-ba0d0001ab16)
+  compiled code at target\run\banking_fraud_dbt\models\dim_merchant.sql.
+[0m21:21:02.768492 [debug] [Thread-7 (]: Marking all children of 'model.banking_fraud_dbt.dim_card' to be skipped because of status 'error'.  Reason: Database Error in model dim_card (models\dim_card.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=cda4d314-40b8-40c5-bbfb-7d2c0c1e2032, sfqid=01c93f29-000d-2851-0000-ba0d0001ab0e)
+  compiled code at target\run\banking_fraud_dbt\models\dim_card.sql.
+[0m21:21:02.765057 [error] [Thread-2 (]: 2 of 5 ERROR creating sql table model ANALYTICS_ANALYTICS.dim_customer ......... [[31mERROR[0m in 0.54s]
+[0m21:21:02.765779 [error] [Thread-4 (]: 4 of 5 ERROR creating sql table model ANALYTICS_ANALYTICS.fct_transactions ..... [[31mERROR[0m in 0.55s]
+[0m21:21:02.769984 [debug] [Thread-2 (]: Finished running node model.banking_fraud_dbt.dim_customer
+[0m21:21:02.770876 [debug] [Thread-4 (]: Finished running node model.banking_fraud_dbt.fct_transactions
+[0m21:21:02.771921 [debug] [Thread-7 (]: Marking all children of 'model.banking_fraud_dbt.dim_customer' to be skipped because of status 'error'.  Reason: Database Error in model dim_customer (models\dim_customer.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'.
+  syntax error line 8 at position 120 unexpected 'as'. (request_id=bf7a42a0-0ab8-4736-8f80-d59864b2caee, sfqid=01c93f29-000d-2851-0000-ba0d0001ab12)
+  compiled code at target\run\banking_fraud_dbt\models\dim_customer.sql.
+[0m21:21:02.773371 [debug] [Thread-7 (]: Marking all children of 'model.banking_fraud_dbt.fct_transactions' to be skipped because of status 'error'.  Reason: Database Error in model fct_transactions (models\fct_transactions.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=a1c811b6-def3-4aa5-9173-ec151f831d35, sfqid=01c93f29-000d-2851-0000-ba0d0001ab0a)
+  compiled code at target\run\banking_fraud_dbt\models\fct_transactions.sql.
+[0m21:21:02.774465 [debug] [Thread-3 (]: Began running node model.banking_fraud_dbt.fct_fraud_alerts
+[0m21:21:02.774956 [info ] [Thread-3 (]: 5 of 5 SKIP relation ANALYTICS_ANALYTICS.fct_fraud_alerts ...................... [[33mSKIP[0m]
+[0m21:21:02.775912 [debug] [Thread-3 (]: Finished running node model.banking_fraud_dbt.fct_fraud_alerts
+[0m21:21:02.778248 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:21:02.778639 [debug] [MainThread]: Connection 'create_FRAUD_DW_ANALYTICS_ANALYTICS' was left open.
+[0m21:21:02.778945 [debug] [MainThread]: On create_FRAUD_DW_ANALYTICS_ANALYTICS: Close
+[0m21:21:02.959340 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS' was left open.
+[0m21:21:02.960212 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: Close
+[0m21:21:03.210963 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS' was left open.
+[0m21:21:03.212506 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS: Close
+[0m21:21:03.414797 [debug] [MainThread]: Connection 'model.banking_fraud_dbt.fct_transactions' was left open.
+[0m21:21:03.415468 [debug] [MainThread]: On model.banking_fraud_dbt.fct_transactions: Close
+[0m21:21:03.619989 [debug] [MainThread]: Connection 'model.banking_fraud_dbt.dim_merchant' was left open.
+[0m21:21:03.620545 [debug] [MainThread]: On model.banking_fraud_dbt.dim_merchant: Close
+[0m21:21:03.825520 [debug] [MainThread]: Connection 'model.banking_fraud_dbt.dim_card' was left open.
+[0m21:21:03.826580 [debug] [MainThread]: On model.banking_fraud_dbt.dim_card: Close
+[0m21:21:04.029954 [debug] [MainThread]: Connection 'model.banking_fraud_dbt.dim_customer' was left open.
+[0m21:21:04.030986 [debug] [MainThread]: On model.banking_fraud_dbt.dim_customer: Close
+[0m21:21:04.234212 [info ] [MainThread]: 
+[0m21:21:04.234833 [info ] [MainThread]: Finished running 5 table models in 0 hours 0 minutes and 4.38 seconds (4.38s).
+[0m21:21:04.236315 [debug] [MainThread]: Command end result
+[0m21:21:04.278386 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:21:04.284076 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:21:04.287578 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:21:04.294685 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\run_results.json
+[0m21:21:04.295034 [info ] [MainThread]: 
+[0m21:21:04.296016 [info ] [MainThread]: [31mCompleted with 4 errors, 0 partial successes, and 0 warnings:[0m
+[0m21:21:04.296897 [info ] [MainThread]: 
+[0m21:21:04.297610 [error] [MainThread]: [[31mERROR[0m]: in model dim_merchant (models\dim_merchant.sql)
+[0m21:21:04.299361 [error] [MainThread]:   Database Error in model dim_merchant (models\dim_merchant.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=c79482c1-fea0-4d71-8c84-b53c6df957e5, sfqid=01c93f29-000d-2851-0000-ba0d0001ab16)
+  compiled code at target\run\banking_fraud_dbt\models\dim_merchant.sql
+[0m21:21:04.302738 [info ] [MainThread]: 
+[0m21:21:04.304018 [info ] [MainThread]:   compiled code at target\compiled\banking_fraud_dbt\models\dim_merchant.sql
+[0m21:21:04.304740 [info ] [MainThread]: 
+[0m21:21:04.305417 [error] [MainThread]: [[31mERROR[0m]: in model dim_card (models\dim_card.sql)
+[0m21:21:04.306223 [error] [MainThread]:   Database Error in model dim_card (models\dim_card.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=cda4d314-40b8-40c5-bbfb-7d2c0c1e2032, sfqid=01c93f29-000d-2851-0000-ba0d0001ab0e)
+  compiled code at target\run\banking_fraud_dbt\models\dim_card.sql
+[0m21:21:04.307269 [info ] [MainThread]: 
+[0m21:21:04.308444 [info ] [MainThread]:   compiled code at target\compiled\banking_fraud_dbt\models\dim_card.sql
+[0m21:21:04.310030 [info ] [MainThread]: 
+[0m21:21:04.311587 [error] [MainThread]: [[31mERROR[0m]: in model dim_customer (models\dim_customer.sql)
+[0m21:21:04.312631 [error] [MainThread]:   Database Error in model dim_customer (models\dim_customer.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'.
+  syntax error line 8 at position 120 unexpected 'as'. (request_id=bf7a42a0-0ab8-4736-8f80-d59864b2caee, sfqid=01c93f29-000d-2851-0000-ba0d0001ab12)
+  compiled code at target\run\banking_fraud_dbt\models\dim_customer.sql
+[0m21:21:04.313432 [info ] [MainThread]: 
+[0m21:21:04.314193 [info ] [MainThread]:   compiled code at target\compiled\banking_fraud_dbt\models\dim_customer.sql
+[0m21:21:04.315957 [info ] [MainThread]: 
+[0m21:21:04.317556 [error] [MainThread]: [[31mERROR[0m]: in model fct_transactions (models\fct_transactions.sql)
+[0m21:21:04.318707 [error] [MainThread]:   Database Error in model fct_transactions (models\fct_transactions.sql)
+  001003 (42000): SQL compilation error:
+  syntax error line 8 at position 8 unexpected '﻿s'. (request_id=a1c811b6-def3-4aa5-9173-ec151f831d35, sfqid=01c93f29-000d-2851-0000-ba0d0001ab0a)
+  compiled code at target\run\banking_fraud_dbt\models\fct_transactions.sql
+[0m21:21:04.319805 [info ] [MainThread]: 
+[0m21:21:04.320611 [info ] [MainThread]:   compiled code at target\compiled\banking_fraud_dbt\models\fct_transactions.sql
+[0m21:21:04.321031 [info ] [MainThread]: 
+[0m21:21:04.321525 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=4 SKIP=1 NO-OP=0 REUSED=0 TOTAL=5
+[0m21:21:04.322880 [debug] [MainThread]: Command `dbt run` failed at 21:21:04.322756 after 6.24 seconds
+[0m21:21:04.323262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002717F572580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002717F30D390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027110E42510>]}
+[0m21:21:04.323591 [debug] [MainThread]: Flushing usage events
+[0m21:21:05.771064 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:26:24.264075 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BB7AE6270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BB49C56D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BBA1E7C50>]}
+
+
+============================== 21:26:24.268159 | 3084ff23-4bd5-45ca-b861-e0772e60ef0d ==============================
+[0m21:26:24.268159 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:26:24.268936 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt snapshot', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:26:24.269443 [debug] [MainThread]: Tracking: tracking
+[0m21:26:24.834623 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:26:24.835109 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:26:24.835412 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:26:25.087728 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3084ff23-4bd5-45ca-b861-e0772e60ef0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BB800B230>]}
+[0m21:26:25.152429 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3084ff23-4bd5-45ca-b861-e0772e60ef0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BB602E7A0>]}
+[0m21:26:25.153761 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:26:25.507839 [debug] [MainThread]: checksum: 8c3116d36c2346db31dac78ae3a1b3c5405e2e424750dcfef903d787ec76e88a, vars: {}, profile: fraud_dw, target: dev, version: 1.13.0b1
+[0m21:26:25.626190 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m21:26:25.627148 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '3084ff23-4bd5-45ca-b861-e0772e60ef0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCB6E2450>]}
+[0m21:26:27.105704 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3084ff23-4bd5-45ca-b861-e0772e60ef0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCB3DBC50>]}
+[0m21:26:27.208657 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:26:27.211757 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:26:27.233315 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:26:27.250869 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3084ff23-4bd5-45ca-b861-e0772e60ef0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCBA33930>]}
+[0m21:26:27.251506 [info ] [MainThread]: Found 5 models, 1 snapshot, 1 test, 5 sources, 568 macros
+[0m21:26:27.252082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3084ff23-4bd5-45ca-b861-e0772e60ef0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCBD7CA10>]}
+[0m21:26:27.254358 [info ] [MainThread]: 
+[0m21:26:27.255274 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:26:27.256044 [info ] [MainThread]: 
+[0m21:26:27.256750 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:26:27.258035 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW'
+[0m21:26:27.276472 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW"
+[0m21:26:27.277069 [debug] [ThreadPool]: On list_FRAUD_DW: show terse schemas in database FRAUD_DW
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW"} */
+[0m21:26:27.277592 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:26:29.150793 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 1.873 seconds
+[0m21:26:29.161615 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS'
+[0m21:26:29.172681 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:26:29.173112 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show objects in FRAUD_DW.ANALYTICS_ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */;
+[0m21:26:29.173387 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:26:29.174177 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS'
+[0m21:26:29.175460 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:26:29.175898 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show objects in FRAUD_DW.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */;
+[0m21:26:29.176428 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:26:29.459888 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.283 seconds
+[0m21:26:29.460583 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.287 seconds
+[0m21:26:29.468933 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:26:29.469534 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS_ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */
+[0m21:26:29.472688 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:26:29.473056 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */
+[0m21:26:29.566833 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.097 seconds
+[0m21:26:29.568102 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.095 seconds
+[0m21:26:29.576027 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3084ff23-4bd5-45ca-b861-e0772e60ef0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCBCFAED0>]}
+[0m21:26:29.580103 [debug] [Thread-1 (]: Began running node snapshot.banking_fraud_dbt.snap_customers
+[0m21:26:29.580696 [info ] [Thread-1 (]: 1 of 1 START snapshot ANALYTICS.snap_customers ................................. [RUN]
+[0m21:26:29.581851 [debug] [Thread-1 (]: Acquiring new snowflake connection 'snapshot.banking_fraud_dbt.snap_customers'
+[0m21:26:29.582180 [debug] [Thread-1 (]: Began compiling node snapshot.banking_fraud_dbt.snap_customers
+[0m21:26:29.587795 [debug] [Thread-1 (]: Writing injected SQL for node "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:29.589260 [debug] [Thread-1 (]: Began executing node snapshot.banking_fraud_dbt.snap_customers
+[0m21:26:29.642105 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:29.642533 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: select * from (
+        select full_name, email, address, risk_tier from (
+                
+
+select customer_id, full_name, email, address, risk_tier, created_at from FRAUD_DW.RAW.raw_customers
+            ) subq
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:29.642832 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m21:26:30.177944 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.535 seconds
+[0m21:26:30.192835 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:30.193276 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: describe table "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS"
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:30.288507 [debug] [Thread-1 (]: SQL status: SUCCESS 10 in 0.095 seconds
+[0m21:26:30.298893 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:30.299294 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: describe table "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS"
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:30.381574 [debug] [Thread-1 (]: SQL status: SUCCESS 10 in 0.082 seconds
+[0m21:26:30.431025 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:30.431572 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: create or replace temporary table "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS__dbt_tmp"
+as (
+    
+    
+    with snapshot_query as (
+
+        
+
+select customer_id, full_name, email, address, risk_tier, created_at from FRAUD_DW.RAW.raw_customers
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        customer_id as dbt_unique_key
+    
+
+        from "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS"
+        where
+            
+                dbt_valid_to is null
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        customer_id as dbt_unique_key
+    
+,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+            
+  
+  coalesce(nullif(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())), to_timestamp_ntz(convert_timezone('UTC', current_timestamp()))), null)
+  as dbt_valid_to
+,
+            md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        customer_id as dbt_unique_key
+    
+,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data."FULL_NAME" != source_data."FULL_NAME"
+        or
+        (
+            ((snapshotted_data."FULL_NAME" is null) and not (source_data."FULL_NAME" is null))
+            or
+            ((not snapshotted_data."FULL_NAME" is null) and (source_data."FULL_NAME" is null))
+        ) or snapshotted_data."EMAIL" != source_data."EMAIL"
+        or
+        (
+            ((snapshotted_data."EMAIL" is null) and not (source_data."EMAIL" is null))
+            or
+            ((not snapshotted_data."EMAIL" is null) and (source_data."EMAIL" is null))
+        ) or snapshotted_data."ADDRESS" != source_data."ADDRESS"
+        or
+        (
+            ((snapshotted_data."ADDRESS" is null) and not (source_data."ADDRESS" is null))
+            or
+            ((not snapshotted_data."ADDRESS" is null) and (source_data."ADDRESS" is null))
+        ) or snapshotted_data."RISK_TIER" != source_data."RISK_TIER"
+        or
+        (
+            ((snapshotted_data."RISK_TIER" is null) and not (source_data."RISK_TIER" is null))
+            or
+            ((not snapshotted_data."RISK_TIER" is null) and (source_data."RISK_TIER" is null))
+        ))
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data."FULL_NAME" != source_data."FULL_NAME"
+        or
+        (
+            ((snapshotted_data."FULL_NAME" is null) and not (source_data."FULL_NAME" is null))
+            or
+            ((not snapshotted_data."FULL_NAME" is null) and (source_data."FULL_NAME" is null))
+        ) or snapshotted_data."EMAIL" != source_data."EMAIL"
+        or
+        (
+            ((snapshotted_data."EMAIL" is null) and not (source_data."EMAIL" is null))
+            or
+            ((not snapshotted_data."EMAIL" is null) and (source_data."EMAIL" is null))
+        ) or snapshotted_data."ADDRESS" != source_data."ADDRESS"
+        or
+        (
+            ((snapshotted_data."ADDRESS" is null) and not (source_data."ADDRESS" is null))
+            or
+            ((not snapshotted_data."ADDRESS" is null) and (source_data."ADDRESS" is null))
+        ) or snapshotted_data."RISK_TIER" != source_data."RISK_TIER"
+        or
+        (
+            ((snapshotted_data."RISK_TIER" is null) and not (source_data."RISK_TIER" is null))
+            or
+            ((not snapshotted_data."RISK_TIER" is null) and (source_data."RISK_TIER" is null))
+        ))
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */;
+[0m21:26:31.202176 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.770 seconds
+[0m21:26:31.209535 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:31.210236 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: describe table "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:31.306785 [debug] [Thread-1 (]: SQL status: SUCCESS 12 in 0.096 seconds
+[0m21:26:31.312507 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:31.312996 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: describe table "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS"
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:31.405793 [debug] [Thread-1 (]: SQL status: SUCCESS 10 in 0.092 seconds
+[0m21:26:31.411688 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:31.412270 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: describe table "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:31.509436 [debug] [Thread-1 (]: SQL status: SUCCESS 12 in 0.097 seconds
+[0m21:26:31.516621 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:31.517094 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: describe table "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS"
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:31.608560 [debug] [Thread-1 (]: SQL status: SUCCESS 10 in 0.091 seconds
+[0m21:26:31.616455 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:31.616895 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: describe table "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS__dbt_tmp"
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:31.697898 [debug] [Thread-1 (]: SQL status: SUCCESS 12 in 0.081 seconds
+[0m21:26:31.726303 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:31.727119 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: select * from (
+        
+    
+    with snapshot_query as (
+
+        
+
+select customer_id, full_name, email, address, risk_tier, created_at from FRAUD_DW.RAW.raw_customers
+
+    ),
+
+    snapshotted_data as (
+
+        select *, 
+    
+        customer_id as dbt_unique_key
+    
+
+        from "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS"
+        where
+            
+                dbt_valid_to is null
+            
+
+    ),
+
+    insertions_source_data as (
+
+        select *, 
+    
+        customer_id as dbt_unique_key
+    
+,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+            
+  
+  coalesce(nullif(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())), to_timestamp_ntz(convert_timezone('UTC', current_timestamp()))), null)
+  as dbt_valid_to
+,
+            md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as varchar ), '')
+        ) as dbt_scd_id
+
+        from snapshot_query
+    ),
+
+    updates_source_data as (
+
+        select *, 
+    
+        customer_id as dbt_unique_key
+    
+,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_updated_at,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_from,
+            to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_valid_to
+
+        from snapshot_query
+    ),
+
+    insertions as (
+
+        select
+            'insert' as dbt_change_type,
+            source_data.*
+
+        from insertions_source_data as source_data
+        left outer join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+            where 
+    
+        snapshotted_data.dbt_unique_key is null
+    
+
+            or (
+    
+        snapshotted_data.dbt_unique_key is not null
+    
+ and (
+               (snapshotted_data."FULL_NAME" != source_data."FULL_NAME"
+        or
+        (
+            ((snapshotted_data."FULL_NAME" is null) and not (source_data."FULL_NAME" is null))
+            or
+            ((not snapshotted_data."FULL_NAME" is null) and (source_data."FULL_NAME" is null))
+        ) or snapshotted_data."EMAIL" != source_data."EMAIL"
+        or
+        (
+            ((snapshotted_data."EMAIL" is null) and not (source_data."EMAIL" is null))
+            or
+            ((not snapshotted_data."EMAIL" is null) and (source_data."EMAIL" is null))
+        ) or snapshotted_data."ADDRESS" != source_data."ADDRESS"
+        or
+        (
+            ((snapshotted_data."ADDRESS" is null) and not (source_data."ADDRESS" is null))
+            or
+            ((not snapshotted_data."ADDRESS" is null) and (source_data."ADDRESS" is null))
+        ) or snapshotted_data."RISK_TIER" != source_data."RISK_TIER"
+        or
+        (
+            ((snapshotted_data."RISK_TIER" is null) and not (source_data."RISK_TIER" is null))
+            or
+            ((not snapshotted_data."RISK_TIER" is null) and (source_data."RISK_TIER" is null))
+        ))
+            )
+
+        )
+
+    ),
+
+    updates as (
+
+        select
+            'update' as dbt_change_type,
+            source_data.*,
+            snapshotted_data.dbt_scd_id
+
+        from updates_source_data as source_data
+        join snapshotted_data
+            on 
+    
+        snapshotted_data.dbt_unique_key = source_data.dbt_unique_key
+    
+
+        where (
+            (snapshotted_data."FULL_NAME" != source_data."FULL_NAME"
+        or
+        (
+            ((snapshotted_data."FULL_NAME" is null) and not (source_data."FULL_NAME" is null))
+            or
+            ((not snapshotted_data."FULL_NAME" is null) and (source_data."FULL_NAME" is null))
+        ) or snapshotted_data."EMAIL" != source_data."EMAIL"
+        or
+        (
+            ((snapshotted_data."EMAIL" is null) and not (source_data."EMAIL" is null))
+            or
+            ((not snapshotted_data."EMAIL" is null) and (source_data."EMAIL" is null))
+        ) or snapshotted_data."ADDRESS" != source_data."ADDRESS"
+        or
+        (
+            ((snapshotted_data."ADDRESS" is null) and not (source_data."ADDRESS" is null))
+            or
+            ((not snapshotted_data."ADDRESS" is null) and (source_data."ADDRESS" is null))
+        ) or snapshotted_data."RISK_TIER" != source_data."RISK_TIER"
+        or
+        (
+            ((snapshotted_data."RISK_TIER" is null) and not (source_data."RISK_TIER" is null))
+            or
+            ((not snapshotted_data."RISK_TIER" is null) and (source_data."RISK_TIER" is null))
+        ))
+        )
+    )
+
+    select * from insertions
+    union all
+    select * from updates
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:31.914602 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.187 seconds
+[0m21:26:31.918310 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:31.918720 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:32.018474 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.099 seconds
+[0m21:26:32.019520 [debug] [Thread-1 (]: Writing runtime sql for node "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:32.020769 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:32.021158 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: BEGIN
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:32.115665 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.094 seconds
+[0m21:26:32.116536 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:32.117341 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: merge into "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS" as DBT_INTERNAL_DEST
+    using "FRAUD_DW"."ANALYTICS"."SNAP_CUSTOMERS__dbt_tmp" as DBT_INTERNAL_SOURCE
+    on DBT_INTERNAL_SOURCE.dbt_scd_id = DBT_INTERNAL_DEST.dbt_scd_id
+
+    when matched
+     
+       and DBT_INTERNAL_DEST.dbt_valid_to is null
+     
+     and DBT_INTERNAL_SOURCE.dbt_change_type in ('update', 'delete')
+        then update
+        set dbt_valid_to = DBT_INTERNAL_SOURCE.dbt_valid_to
+
+    when not matched
+     and DBT_INTERNAL_SOURCE.dbt_change_type = 'insert'
+        then insert ("CUSTOMER_ID", "FULL_NAME", "EMAIL", "ADDRESS", "RISK_TIER", "CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+        values ("CUSTOMER_ID", "FULL_NAME", "EMAIL", "ADDRESS", "RISK_TIER", "CREATED_AT", "DBT_UPDATED_AT", "DBT_VALID_FROM", "DBT_VALID_TO", "DBT_SCD_ID")
+
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */;
+[0m21:26:32.369572 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.252 seconds
+[0m21:26:32.370117 [debug] [Thread-1 (]: Using snowflake connection "snapshot.banking_fraud_dbt.snap_customers"
+[0m21:26:32.370441 [debug] [Thread-1 (]: On snapshot.banking_fraud_dbt.snap_customers: COMMIT
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "snapshot.banking_fraud_dbt.snap_customers"} */
+[0m21:26:32.529225 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.158 seconds
+[0m21:26:32.557792 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3084ff23-4bd5-45ca-b861-e0772e60ef0d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCBDC1860>]}
+[0m21:26:32.558820 [info ] [Thread-1 (]: 1 of 1 OK snapshotted ANALYTICS.snap_customers ................................. [[32mSUCCESS 0[0m in 2.97s]
+[0m21:26:32.559669 [debug] [Thread-1 (]: Finished running node snapshot.banking_fraud_dbt.snap_customers
+[0m21:26:32.561326 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:26:32.561676 [debug] [MainThread]: Connection 'list_FRAUD_DW' was left open.
+[0m21:26:32.561970 [debug] [MainThread]: On list_FRAUD_DW: Close
+[0m21:26:32.732866 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS' was left open.
+[0m21:26:32.733375 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: Close
+[0m21:26:32.834430 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS' was left open.
+[0m21:26:32.834964 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS: Close
+[0m21:26:33.039731 [debug] [MainThread]: Connection 'snapshot.banking_fraud_dbt.snap_customers' was left open.
+[0m21:26:33.040405 [debug] [MainThread]: On snapshot.banking_fraud_dbt.snap_customers: Close
+[0m21:26:33.244904 [info ] [MainThread]: 
+[0m21:26:33.245514 [info ] [MainThread]: Finished running 1 snapshot in 0 hours 0 minutes and 5.99 seconds (5.99s).
+[0m21:26:33.246379 [debug] [MainThread]: Command end result
+[0m21:26:33.287174 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:26:33.290231 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:26:33.293007 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:26:33.300348 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\run_results.json
+[0m21:26:33.300727 [info ] [MainThread]: 
+[0m21:26:33.301244 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:26:33.301673 [info ] [MainThread]: 
+[0m21:26:33.302047 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m21:26:33.303048 [debug] [MainThread]: Command `dbt snapshot` succeeded at 21:26:33.302939 after 9.25 seconds
+[0m21:26:33.303385 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCBE64F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCBE27020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027BCBCB27D0>]}
+[0m21:26:33.303696 [debug] [MainThread]: Flushing usage events
+[0m21:26:34.780548 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:26:37.202028 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C018482270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0153156D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C01AB77C50>]}
+
+
+============================== 21:26:37.206447 | 144576ad-fff1-490b-ac7c-1d5a92ffb4bc ==============================
+[0m21:26:37.206447 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:26:37.207178 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'invocation_command': 'dbt run', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:26:37.207521 [debug] [MainThread]: Tracking: tracking
+[0m21:26:37.685543 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:26:37.686004 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:26:37.686294 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:26:37.931855 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C01899B230>]}
+[0m21:26:37.996807 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0169C27A0>]}
+[0m21:26:37.998032 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:26:38.342894 [debug] [MainThread]: checksum: 8c3116d36c2346db31dac78ae3a1b3c5405e2e424750dcfef903d787ec76e88a, vars: {}, profile: fraud_dw, target: dev, version: 1.13.0b1
+[0m21:26:38.499795 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m21:26:38.500195 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m21:26:38.500437 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m21:26:38.509196 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02C042B50>]}
+[0m21:26:38.659865 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:26:38.662642 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:26:38.680134 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:26:38.692042 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02BFC2E40>]}
+[0m21:26:38.692532 [info ] [MainThread]: Found 5 models, 1 snapshot, 1 test, 5 sources, 568 macros
+[0m21:26:38.693018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02C290BB0>]}
+[0m21:26:38.695026 [info ] [MainThread]: 
+[0m21:26:38.695558 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:26:38.695939 [info ] [MainThread]: 
+[0m21:26:38.696535 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:26:38.703529 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW'
+[0m21:26:38.719779 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW"
+[0m21:26:38.720176 [debug] [ThreadPool]: On list_FRAUD_DW: show terse schemas in database FRAUD_DW
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW"} */
+[0m21:26:38.720444 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:26:39.083383 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.363 seconds
+[0m21:26:39.089782 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS'
+[0m21:26:39.101888 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:26:39.102365 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show objects in FRAUD_DW.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */;
+[0m21:26:39.102701 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:26:39.103382 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS'
+[0m21:26:39.105709 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:26:39.106065 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show objects in FRAUD_DW.ANALYTICS_ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */;
+[0m21:26:39.106331 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:26:39.391311 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.289 seconds
+[0m21:26:39.391872 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.286 seconds
+[0m21:26:39.400182 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:26:39.402462 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS_ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */
+[0m21:26:39.404525 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:26:39.405036 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */
+[0m21:26:39.494052 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.091 seconds
+[0m21:26:39.494747 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.089 seconds
+[0m21:26:39.501168 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02C223C70>]}
+[0m21:26:39.505104 [debug] [Thread-2 (]: Began running node model.banking_fraud_dbt.dim_customer
+[0m21:26:39.505579 [debug] [Thread-1 (]: Began running node model.banking_fraud_dbt.dim_card
+[0m21:26:39.506041 [debug] [Thread-4 (]: Began running node model.banking_fraud_dbt.fct_transactions
+[0m21:26:39.506402 [debug] [Thread-3 (]: Began running node model.banking_fraud_dbt.dim_merchant
+[0m21:26:39.506898 [info ] [Thread-2 (]: 2 of 5 START sql table model ANALYTICS_ANALYTICS.dim_customer .................. [RUN]
+[0m21:26:39.507372 [info ] [Thread-1 (]: 1 of 5 START sql table model ANALYTICS_ANALYTICS.dim_card ...................... [RUN]
+[0m21:26:39.509023 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.banking_fraud_dbt.dim_customer'
+[0m21:26:39.509545 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.banking_fraud_dbt.dim_card'
+[0m21:26:39.507925 [info ] [Thread-4 (]: 4 of 5 START sql table model ANALYTICS_ANALYTICS.fct_transactions .............. [RUN]
+[0m21:26:39.510075 [debug] [Thread-2 (]: Began compiling node model.banking_fraud_dbt.dim_customer
+[0m21:26:39.510546 [debug] [Thread-1 (]: Began compiling node model.banking_fraud_dbt.dim_card
+[0m21:26:39.508372 [info ] [Thread-3 (]: 3 of 5 START sql table model ANALYTICS_ANALYTICS.dim_merchant .................. [RUN]
+[0m21:26:39.511295 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.banking_fraud_dbt.fct_transactions'
+[0m21:26:39.519058 [debug] [Thread-2 (]: Writing injected SQL for node "model.banking_fraud_dbt.dim_customer"
+[0m21:26:39.521029 [debug] [Thread-1 (]: Writing injected SQL for node "model.banking_fraud_dbt.dim_card"
+[0m21:26:39.521782 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.banking_fraud_dbt.dim_merchant'
+[0m21:26:39.522260 [debug] [Thread-4 (]: Began compiling node model.banking_fraud_dbt.fct_transactions
+[0m21:26:39.522868 [debug] [Thread-3 (]: Began compiling node model.banking_fraud_dbt.dim_merchant
+[0m21:26:39.524723 [debug] [Thread-4 (]: Writing injected SQL for node "model.banking_fraud_dbt.fct_transactions"
+[0m21:26:39.526729 [debug] [Thread-3 (]: Writing injected SQL for node "model.banking_fraud_dbt.dim_merchant"
+[0m21:26:39.527895 [debug] [Thread-2 (]: Began executing node model.banking_fraud_dbt.dim_customer
+[0m21:26:39.568854 [debug] [Thread-2 (]: Writing runtime sql for node "model.banking_fraud_dbt.dim_customer"
+[0m21:26:39.569701 [debug] [Thread-1 (]: Began executing node model.banking_fraud_dbt.dim_card
+[0m21:26:39.570155 [debug] [Thread-4 (]: Began executing node model.banking_fraud_dbt.fct_transactions
+[0m21:26:39.572558 [debug] [Thread-1 (]: Writing runtime sql for node "model.banking_fraud_dbt.dim_card"
+[0m21:26:39.572963 [debug] [Thread-3 (]: Began executing node model.banking_fraud_dbt.dim_merchant
+[0m21:26:39.575402 [debug] [Thread-4 (]: Writing runtime sql for node "model.banking_fraud_dbt.fct_transactions"
+[0m21:26:39.576025 [debug] [Thread-2 (]: Using snowflake connection "model.banking_fraud_dbt.dim_customer"
+[0m21:26:39.578869 [debug] [Thread-3 (]: Writing runtime sql for node "model.banking_fraud_dbt.dim_merchant"
+[0m21:26:39.579560 [debug] [Thread-2 (]: On model.banking_fraud_dbt.dim_customer: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.dim_customer
+    
+
+    
+    
+    
+    
+    as (select customer_id, full_name, email, address, risk_tier, dbt_valid_from, dbt_valid_to, (dbt_valid_to is null) as is_current
+from FRAUD_DW.ANALYTICS.snap_customers
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.dim_customer"} */;
+[0m21:26:39.580117 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m21:26:39.581537 [debug] [Thread-1 (]: Using snowflake connection "model.banking_fraud_dbt.dim_card"
+[0m21:26:39.582107 [debug] [Thread-1 (]: On model.banking_fraud_dbt.dim_card: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.dim_card
+    
+
+    
+    
+    
+    
+    as (select card_id, customer_id, card_last4, card_network, status, issued_at
+from FRAUD_DW.RAW.raw_cards
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.dim_card"} */;
+[0m21:26:39.582614 [debug] [Thread-4 (]: Using snowflake connection "model.banking_fraud_dbt.fct_transactions"
+[0m21:26:39.582981 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m21:26:39.583422 [debug] [Thread-3 (]: Using snowflake connection "model.banking_fraud_dbt.dim_merchant"
+[0m21:26:39.583811 [debug] [Thread-4 (]: On model.banking_fraud_dbt.fct_transactions: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.fct_transactions
+    
+
+    
+    
+    
+    
+    as (select transaction_id, card_id, customer_id, merchant_id, amount, currency, tx_ts,
+       tx_count_2m, avg_card_amount, velocity_flag, amount_spike_flag, high_risk_merchant_flag, fraud_decision
+from FRAUD_DW.RAW.raw_transactions_scored
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.fct_transactions"} */;
+[0m21:26:39.584794 [debug] [Thread-3 (]: On model.banking_fraud_dbt.dim_merchant: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.dim_merchant
+    
+
+    
+    
+    
+    
+    as (select merchant_id, merchant_name, category, country, is_high_risk
+from FRAUD_DW.RAW.raw_merchants
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.dim_merchant"} */;
+[0m21:26:39.585232 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m21:26:39.585651 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m21:26:40.311605 [debug] [Thread-2 (]: SQL status: SUCCESS 250 in 0.731 seconds
+[0m21:26:40.335566 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02C316150>]}
+[0m21:26:40.336435 [info ] [Thread-2 (]: 2 of 5 OK created sql table model ANALYTICS_ANALYTICS.dim_customer ............. [[32mSUCCESS 250[0m in 0.83s]
+[0m21:26:40.337710 [debug] [Thread-2 (]: Finished running node model.banking_fraud_dbt.dim_customer
+[0m21:26:40.339773 [debug] [Thread-1 (]: SQL status: SUCCESS 320 in 0.757 seconds
+[0m21:26:40.343145 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02C3287E0>]}
+[0m21:26:40.344082 [info ] [Thread-1 (]: 1 of 5 OK created sql table model ANALYTICS_ANALYTICS.dim_card ................. [[32mSUCCESS 320[0m in 0.83s]
+[0m21:26:40.345360 [debug] [Thread-1 (]: Finished running node model.banking_fraud_dbt.dim_card
+[0m21:26:40.415109 [debug] [Thread-4 (]: SQL status: SUCCESS 3007 in 0.830 seconds
+[0m21:26:40.416321 [debug] [Thread-3 (]: SQL status: SUCCESS 80 in 0.831 seconds
+[0m21:26:40.420377 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02C2E7D90>]}
+[0m21:26:40.421056 [info ] [Thread-4 (]: 4 of 5 OK created sql table model ANALYTICS_ANALYTICS.fct_transactions ......... [[32mSUCCESS 3007[0m in 0.91s]
+[0m21:26:40.422026 [debug] [Thread-4 (]: Finished running node model.banking_fraud_dbt.fct_transactions
+[0m21:26:40.422800 [debug] [Thread-2 (]: Began running node model.banking_fraud_dbt.fct_fraud_alerts
+[0m21:26:40.423249 [info ] [Thread-2 (]: 5 of 5 START sql table model ANALYTICS_ANALYTICS.fct_fraud_alerts .............. [RUN]
+[0m21:26:40.424573 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.banking_fraud_dbt.dim_customer, now model.banking_fraud_dbt.fct_fraud_alerts)
+[0m21:26:40.424942 [debug] [Thread-2 (]: Began compiling node model.banking_fraud_dbt.fct_fraud_alerts
+[0m21:26:40.427430 [debug] [Thread-2 (]: Writing injected SQL for node "model.banking_fraud_dbt.fct_fraud_alerts"
+[0m21:26:40.429411 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02BFFEFD0>]}
+[0m21:26:40.430242 [info ] [Thread-3 (]: 3 of 5 OK created sql table model ANALYTICS_ANALYTICS.dim_merchant ............. [[32mSUCCESS 80[0m in 0.91s]
+[0m21:26:40.431243 [debug] [Thread-3 (]: Finished running node model.banking_fraud_dbt.dim_merchant
+[0m21:26:40.432365 [debug] [Thread-2 (]: Began executing node model.banking_fraud_dbt.fct_fraud_alerts
+[0m21:26:40.435525 [debug] [Thread-2 (]: Writing runtime sql for node "model.banking_fraud_dbt.fct_fraud_alerts"
+[0m21:26:40.437052 [debug] [Thread-2 (]: Using snowflake connection "model.banking_fraud_dbt.fct_fraud_alerts"
+[0m21:26:40.437507 [debug] [Thread-2 (]: On model.banking_fraud_dbt.fct_fraud_alerts: create or replace transient table FRAUD_DW.ANALYTICS_ANALYTICS.fct_fraud_alerts
+    
+
+    
+    
+    
+    
+    as (select * from FRAUD_DW.ANALYTICS_ANALYTICS.fct_transactions where fraud_decision in ('REVIEW','BLOCKED')
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "model.banking_fraud_dbt.fct_fraud_alerts"} */;
+[0m21:26:41.131129 [debug] [Thread-2 (]: SQL status: SUCCESS 1063 in 0.693 seconds
+[0m21:26:41.134739 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '144576ad-fff1-490b-ac7c-1d5a92ffb4bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02C29FE00>]}
+[0m21:26:41.135373 [info ] [Thread-2 (]: 5 of 5 OK created sql table model ANALYTICS_ANALYTICS.fct_fraud_alerts ......... [[32mSUCCESS 1063[0m in 0.71s]
+[0m21:26:41.136033 [debug] [Thread-2 (]: Finished running node model.banking_fraud_dbt.fct_fraud_alerts
+[0m21:26:41.137471 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:26:41.137778 [debug] [MainThread]: Connection 'list_FRAUD_DW' was left open.
+[0m21:26:41.138035 [debug] [MainThread]: On list_FRAUD_DW: Close
+[0m21:26:41.333736 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS' was left open.
+[0m21:26:41.334333 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS: Close
+[0m21:26:41.436435 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS' was left open.
+[0m21:26:41.436920 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: Close
+[0m21:26:41.641167 [debug] [MainThread]: Connection 'model.banking_fraud_dbt.fct_fraud_alerts' was left open.
+[0m21:26:41.641605 [debug] [MainThread]: On model.banking_fraud_dbt.fct_fraud_alerts: Close
+[0m21:26:41.730517 [debug] [MainThread]: Connection 'model.banking_fraud_dbt.dim_card' was left open.
+[0m21:26:41.731054 [debug] [MainThread]: On model.banking_fraud_dbt.dim_card: Close
+[0m21:26:41.845713 [debug] [MainThread]: Connection 'model.banking_fraud_dbt.fct_transactions' was left open.
+[0m21:26:41.846262 [debug] [MainThread]: On model.banking_fraud_dbt.fct_transactions: Close
+[0m21:26:42.042555 [debug] [MainThread]: Connection 'model.banking_fraud_dbt.dim_merchant' was left open.
+[0m21:26:42.043090 [debug] [MainThread]: On model.banking_fraud_dbt.dim_merchant: Close
+[0m21:26:42.154329 [info ] [MainThread]: 
+[0m21:26:42.155048 [info ] [MainThread]: Finished running 5 table models in 0 hours 0 minutes and 3.46 seconds (3.46s).
+[0m21:26:42.156536 [debug] [MainThread]: Command end result
+[0m21:26:42.190270 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:26:42.193041 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:26:42.197105 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:26:42.204179 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\run_results.json
+[0m21:26:42.204529 [info ] [MainThread]: 
+[0m21:26:42.205016 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:26:42.205556 [info ] [MainThread]: 
+[0m21:26:42.206019 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m21:26:42.207003 [debug] [MainThread]: Command `dbt run` succeeded at 21:26:42.206891 after 5.16 seconds
+[0m21:26:42.207344 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0188BF2F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C01AB31AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C02C2CFC50>]}
+[0m21:26:42.207682 [debug] [MainThread]: Flushing usage events
+[0m21:26:43.878266 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:26:46.318340 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C3C582270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C394256D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C3EC77C50>]}
+
+
+============================== 21:26:46.322598 | 1dfebd0e-dff7-45e9-abb1-06ef46d7faf0 ==============================
+[0m21:26:46.322598 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:26:46.323240 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt test', 'log_path': 'C:\\Users\\Admin\\Desktop\\banking-fraud-medallion-databricks-snowflake-dbt\\dbt_fraud\\logs'}
+[0m21:26:46.323561 [debug] [MainThread]: Tracking: tracking
+[0m21:26:46.823256 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:26:46.823749 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:26:46.824052 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:26:47.091398 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1dfebd0e-dff7-45e9-abb1-06ef46d7faf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C3CA9B230>]}
+[0m21:26:47.165825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '1dfebd0e-dff7-45e9-abb1-06ef46d7faf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C3AAD27A0>]}
+[0m21:26:47.167114 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m21:26:47.505794 [debug] [MainThread]: checksum: 8c3116d36c2346db31dac78ae3a1b3c5405e2e424750dcfef903d787ec76e88a, vars: {}, profile: fraud_dw, target: dev, version: 1.13.0b1
+[0m21:26:47.661269 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m21:26:47.661695 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m21:26:47.661957 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m21:26:47.670852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '1dfebd0e-dff7-45e9-abb1-06ef46d7faf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C50152B50>]}
+[0m21:26:47.823599 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:26:47.826857 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:26:47.849306 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:26:47.873761 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '1dfebd0e-dff7-45e9-abb1-06ef46d7faf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C503D64E0>]}
+[0m21:26:47.874376 [info ] [MainThread]: Found 5 models, 1 snapshot, 1 test, 5 sources, 568 macros
+[0m21:26:47.875045 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1dfebd0e-dff7-45e9-abb1-06ef46d7faf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C504217F0>]}
+[0m21:26:47.877320 [info ] [MainThread]: 
+[0m21:26:47.878296 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:26:47.878852 [info ] [MainThread]: 
+[0m21:26:47.879630 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:26:47.884518 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS'
+[0m21:26:47.896720 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_FRAUD_DW_ANALYTICS'
+[0m21:26:47.908441 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:26:47.909027 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:26:47.909453 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show objects in FRAUD_DW.ANALYTICS_ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */;
+[0m21:26:47.909795 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show objects in FRAUD_DW.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */;
+[0m21:26:47.910143 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:26:47.910475 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:26:48.408487 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.498 seconds
+[0m21:26:48.416693 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS"
+[0m21:26:48.417209 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS"} */
+[0m21:26:48.419612 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.509 seconds
+[0m21:26:48.423894 [debug] [ThreadPool]: Using snowflake connection "list_FRAUD_DW_ANALYTICS_ANALYTICS"
+[0m21:26:48.424233 [debug] [ThreadPool]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: show user functions in FRAUD_DW.ANALYTICS_ANALYTICS
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "connection_name": "list_FRAUD_DW_ANALYTICS_ANALYTICS"} */
+[0m21:26:48.504632 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.087 seconds
+[0m21:26:48.505222 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.081 seconds
+[0m21:26:48.511732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1dfebd0e-dff7-45e9-abb1-06ef46d7faf0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5041BEE0>]}
+[0m21:26:48.515550 [debug] [Thread-1 (]: Began running node test.banking_fraud_dbt.assert_zero_lost_cents
+[0m21:26:48.516012 [info ] [Thread-1 (]: 1 of 1 START test assert_zero_lost_cents ....................................... [RUN]
+[0m21:26:48.516611 [debug] [Thread-1 (]: Acquiring new snowflake connection 'test.banking_fraud_dbt.assert_zero_lost_cents'
+[0m21:26:48.516934 [debug] [Thread-1 (]: Began compiling node test.banking_fraud_dbt.assert_zero_lost_cents
+[0m21:26:48.522629 [debug] [Thread-1 (]: Writing injected SQL for node "test.banking_fraud_dbt.assert_zero_lost_cents"
+[0m21:26:48.523940 [debug] [Thread-1 (]: Began executing node test.banking_fraud_dbt.assert_zero_lost_cents
+[0m21:26:48.548135 [debug] [Thread-1 (]: Writing runtime sql for node "test.banking_fraud_dbt.assert_zero_lost_cents"
+[0m21:26:48.549720 [debug] [Thread-1 (]: Using snowflake connection "test.banking_fraud_dbt.assert_zero_lost_cents"
+[0m21:26:48.550125 [debug] [Thread-1 (]: On test.banking_fraud_dbt.assert_zero_lost_cents: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  with s as (select coalesce(sum(amount),0) as amt from FRAUD_DW.RAW.raw_transactions_scored),
+     g as (select coalesce(sum(amount),0) as amt from FRAUD_DW.ANALYTICS_ANALYTICS.fct_transactions)
+select * from s cross join g where abs(s.amt - g.amt) > 0.01
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "fraud_dw", "target_name": "dev", "node_id": "test.banking_fraud_dbt.assert_zero_lost_cents"} */
+[0m21:26:48.550436 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m21:26:48.914087 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.364 seconds
+[0m21:26:48.926765 [info ] [Thread-1 (]: 1 of 1 PASS assert_zero_lost_cents ............................................. [[32mPASS[0m in 0.41s]
+[0m21:26:48.927960 [debug] [Thread-1 (]: Finished running node test.banking_fraud_dbt.assert_zero_lost_cents
+[0m21:26:48.929961 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:26:48.930393 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS_ANALYTICS' was left open.
+[0m21:26:48.930765 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS_ANALYTICS: Close
+[0m21:26:49.058296 [debug] [MainThread]: Connection 'list_FRAUD_DW_ANALYTICS' was left open.
+[0m21:26:49.058872 [debug] [MainThread]: On list_FRAUD_DW_ANALYTICS: Close
+[0m21:26:49.219376 [debug] [MainThread]: Connection 'test.banking_fraud_dbt.assert_zero_lost_cents' was left open.
+[0m21:26:49.220137 [debug] [MainThread]: On test.banking_fraud_dbt.assert_zero_lost_cents: Close
+[0m21:26:49.364920 [info ] [MainThread]: 
+[0m21:26:49.365476 [info ] [MainThread]: Finished running 1 test in 0 hours 0 minutes and 1.49 seconds (1.49s).
+[0m21:26:49.366206 [debug] [MainThread]: Command end result
+[0m21:26:49.400186 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\manifest.json
+[0m21:26:49.402889 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\semantic_manifest.json
+[0m21:26:49.405299 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\osi_document.json
+[0m21:26:49.413106 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Admin\Desktop\banking-fraud-medallion-databricks-snowflake-dbt\dbt_fraud\target\run_results.json
+[0m21:26:49.413479 [info ] [MainThread]: 
+[0m21:26:49.414024 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:26:49.414489 [info ] [MainThread]: 
+[0m21:26:49.414899 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m21:26:49.416014 [debug] [MainThread]: Command `dbt test` succeeded at 21:26:49.415889 after 3.25 seconds
+[0m21:26:49.416432 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C3EA2EE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C504A5650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C504A7120>]}
+[0m21:26:49.416804 [debug] [MainThread]: Flushing usage events
+[0m21:26:50.810993 [debug] [MainThread]: An error was encountered while trying to flush usage events

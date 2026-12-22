@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw
+    database: FRAUD_DW
+    schema: RAW
+    tables:
+      - name: raw_customers
+      - name: raw_cards
+      - name: raw_merchants
+      - name: raw_transactions_scored
+      - name: raw_quarantine
